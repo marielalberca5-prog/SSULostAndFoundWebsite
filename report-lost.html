@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report a Lost Item - SSU Lost and Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-top-bar">
+            <div class="logo-container">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Samar_State_University_Seal.svg/1200px-Samar_State_University_Seal.svg.png" alt="SSU Logo" class="university-logo">
+                <span class="university-name">SAMAR STATE UNIVERSITY</span>
+                <span class="campus-name">MAIN CAMPUS</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="report-lost.html" class="active">Report an Item</a>
+                <a href="view-found.html">Found Items</a>
+                <a href="view-lost.html">Lost Items</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+            <div class="login-register">
+                <a href="#" class="btn btn-primary"><i class="fas fa-user"></i> &nbsp; Login / Register</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container page-content">
+        <h1>Report a Lost Item</h1>
+        <p class="intro-text">Please provide detailed information about your lost item to help us find it faster. All fields marked with <span style="color: red;">*</span> are required.</p>
+
+        <form id="lostItemForm" class="report-form">
+            <div class="form-group">
+                <label for="itemName">Item Name / Type:<span style="color: red;">*</span></label>
+                <input type="text" id="itemName" name="item_name" placeholder="e.g., ID Card, Phone, Wallet" required>
+            </div>
+
+            <div class="form-group">
+                <label for="itemDescription">Detailed Description:<span style="color: red;">*</span></label>
+                <textarea id="itemDescription" name="description" rows="5" placeholder="Color, brand, unique marks, contents (if any), etc." required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="lostLocation">Where did you last see it?<span style="color: red;">*</span></label>
+                <input type="text" id="lostLocation" name="last_seen_location" placeholder="e.g., University Park, Library 2nd Floor, Near CAS Building" required>
+            </div>
+
+            <div class="form-group">
+                <label for="lostDate">Date Lost:<span style="color: red;">*</span></label>
+                <input type="date" id="lostDate" name="date_lost" required>
+            </div>
+
+            <div class="form-group">
+                <label for="item_photo">Upload Photo (Optional):</label>
+                <input type="file" id="item_photo" name="item_photo" accept="image/*" onchange="window.previewImage(event, 'lostItemPreview')">
+                <div class="image-preview-container">
+                    <img id="lostItemPreview" src="#" alt="Image Preview" style="display: none;">
+                    <span id="lostItemPreviewText" class="preview-placeholder-text">No image selected</span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="yourName">Your Full Name:<span style="color: red;">*</span></label>
+                <input type="text" id="yourName" name="your_name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactInfo">Your SSU Email:<span style="color: red;">*</span></label>
+                <input type="email" id="contactInfo" name="contact_info" placeholder="e.g., student@ssu.edu.ph" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit Lost Item Report</button>
+        </form>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Samar_State_University_Seal.svg/1200px-Samar_State_University_Seal.svg.png" alt="SSU Logo" class="university-logo">
+                <span class="university-name">SAMAR STATE UNIVERSITY</span>
+                <span class="campus-name">MAIN CAMPUS</span>
+            </div>
+            <div class="footer-text">
+                <p>Lost something? Don't worry.</p>
+                <p>We're here to help you find it.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fas fa-phone"></i></a>
+            </div>
+            <div class="footer-contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Catbalogan City, Samar, Philippines</p>
+                <p><i class="fas fa-envelope"></i> lostandfound@ssu.edu.ph</p>
+                <p><i class="fas fa-phone"></i> (055) 543-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Samar State University - Lost and Found Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

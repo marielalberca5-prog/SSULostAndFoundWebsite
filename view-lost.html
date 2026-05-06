@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Lost Items - SSU Lost and Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-top-bar">
+            <div class="logo-container">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Samar_State_University_Seal.svg/1200px-Samar_State_University_Seal.svg.png" alt="SSU Logo" class="university-logo">
+                <span class="university-name">SAMAR STATE UNIVERSITY</span>
+                <span class="campus-name">MAIN CAMPUS</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="report-lost.html">Report an Item</a>
+                <a href="view-found.html">Found Items</a>
+                <a href="view-lost.html" class="active">Lost Items</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+            <div class="login-register">
+                <a href="#" class="btn btn-primary"><i class="fas fa-user"></i> &nbsp; Login / Register</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container page-content">
+        <h1>Lost Items Reported at SSU Main Campus</h1>
+        <p class="intro-text">Browse through the list of items that have been reported lost. If you find your item, please check our <a href="how-it-works.html">How It Works</a> page for reclaiming instructions or contact the reporter using the provided information.</p>
+
+        <div class="filter-section">
+            <input type="text" id="search_item" onkeyup="filterTable()" placeholder="Search by item name or description...">
+        </div>
+
+        <div class="table-responsive">
+            <table id="lost_items_table" class="item-table">
+                <thead>
+                    <tr>
+                        <th>Item Name</th>
+                        <th>Description</th>
+                        <th>Last Seen Location</th>
+                        <th>Date Lost</th>
+                        <th>Item Photo</th>
+                        <th>Contact Info</th>
+                    </tr>
+                </thead>
+                <tbody id="lostItemsList">
+                    <!-- Lost items will be dynamically loaded here by script.js -->
+                </tbody>
+            </table>
+            <p id="no_items_msg" class="no-items-message" style="display: none;">No matching lost items found.</p>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Samar_State_University_Seal.svg/1200px-Samar_State_University_Seal.svg.png" alt="SSU Logo" class="university-logo">
+                <span class="university-name">SAMAR STATE UNIVERSITY</span>
+                <span class="campus-name">MAIN CAMPUS</span>
+            </div>
+            <div class="footer-text">
+                <p>Lost something? Don't worry.</p>
+                <p>We're here to help you find it.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fas fa-phone"></i></a>
+            </div>
+            <div class="footer-contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Catbalogan City, Samar, Philippines</p>
+                <p><i class="fas fa-envelope"></i> lostandfound@ssu.edu.ph</p>
+                <p><i class="fas fa-phone"></i> (055) 543-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Samar State University - Lost and Found Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

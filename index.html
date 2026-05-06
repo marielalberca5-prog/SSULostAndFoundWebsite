@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSU Lost and Found</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-top-bar">
+            <div class="logo-container">
+                <!-- Updated logo source -->
+                <img src="images/ssu-logo-circle.png" alt="SSU Logo" class="university-logo">
+                <div class="university-title">
+                    <span class="university-name">SAMAR STATE UNIVERSITY</span>
+                    <span class="campus-name">MAIN CAMPUS</span>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="report-lost.html">Report an Item</a>
+                <a href="report-found.html">Found Items</a>
+                <a href="view-lost.html">Lost Items</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+            <div class="login-register">
+                <a href="#" class="btn btn-primary"><i class="fas fa-user"></i> &nbsp; Login / Register</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Samar State University Main Campus<br>Lost and Found</h1>
+                <p>A safe and easy way to report, find, and reclaim<br>your lost items in our campus.</p>
+                <div class="hero-buttons">
+                    <a href="view-found.html" class="btn btn-primary"><i class="fas fa-search"></i> &nbsp; Browse Found Items</a>
+                    <a href="report-lost.html" class="btn btn-secondary"><i class="fas fa-plus"></i> &nbsp; Report a Lost Item</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section container">
+            <div class="info-card">
+                <div class="icon-wrapper"><i class="fas fa-shield-alt"></i></div>
+                <h3>Safe & Secure</h3>
+                <p>Your items are handled with care and security.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon-wrapper"><i class="fas fa-search"></i></div>
+                <h3>Easy to Search</h3>
+                <p>Browse or search for lost and found items quickly.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon-wrapper"><i class="fas fa-bell"></i></div>
+                <h3>Stay Updated</h3>
+                <p>Get notified when your item is found.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon-wrapper"><i class="fas fa-users"></i></div>
+                <h3>For Everyone</h3>
+                <p>Available for all students, faculty, and staff.</p>
+            </div>
+        </section>
+
+        <section class="action-section container">
+            <div class="action-card">
+                <h3>Report a Lost Item</h3>
+                <p>Let others know about your lost item. Provide details to help find it faster.</p>
+                <img src="images/icon-lost.png" alt="Lost Item Icon" class="action-icon">
+                <a href="report-lost.html" class="btn btn-green">Report Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="action-card">
+                <h3>Browse Found Items</h3>
+                <p>Search through recently found items. Yours might be here!</p>
+                <img src="images/icon-found.png" alt="Found Item Icon" class="action-icon">
+                <a href="view-found.html" class="btn btn-blue">Browse Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="action-card recent-found-items">
+                <h3>Recently Found Items</h3>
+                <div class="item-list">
+                    <!-- Example items. These would ideally be dynamic from JS -->
+                    <div class="item-entry">
+                        <i class="fas fa-wallet"></i>
+                        <p>Black Wallet</p>
+                        <span>May 20, 2024</span> <span class="location">Library</span>
+                    </div>
+                    <div class="item-entry">
+                        <i class="fas fa-id-card"></i>
+                        <p>ID with Blue Lanyard</p>
+                        <span>May 19, 2024</span> <span class="location">Admin Building</span>
+                    </div>
+                    <div class="item-entry">
+                        <i class="fas fa-tshirt"></i>
+                        <p>Gray Hoodie</p>
+                        <span>May 18, 2024</span> <span class="location">Covered Court</span>
+                    </div>
+                </div>
+                <a href="view-found.html" class="view-all">View all found items <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="images/ssu-logo-circle.png" alt="SSU Logo" class="university-logo">
+                <div class="university-title">
+                    <span class="university-name">SAMAR STATE UNIVERSITY</span>
+                    <span class="campus-name">MAIN CAMPUS</span>
+                </div>
+            </div>
+            <div class="footer-text">
+                <p>Lost something? Don't worry.</p>
+                <p>We're here to help you find it.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fas fa-phone"></i></a>
+            </div>
+            <div class="footer-contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Catbalogan City, Samar, Philippines</p>
+                <p><i class="fas fa-envelope"></i> lostandfound@ssu.edu.ph</p>
+                <p><i class="fas fa-phone"></i> (055) 543-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Samar State University - Lost and Found Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
